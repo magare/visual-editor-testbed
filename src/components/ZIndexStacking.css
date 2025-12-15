@@ -1,0 +1,648 @@
+/* Z-Index & Stacking Test Styles */
+
+.zindex-tests {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Basic Z-Index */
+.basic-zindex-demo {
+  position: relative;
+  height: 200px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+}
+
+.z-box {
+  position: absolute;
+  width: 120px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 2px solid rgba(255,255,255,0.3);
+}
+
+.z-1 { background: var(--color-primary); z-index: 1; top: 20px; left: 20px; }
+.z-2 { background: var(--color-secondary); z-index: 2; top: 40px; left: 60px; }
+.z-3 { background: var(--color-success); z-index: 3; top: 60px; left: 100px; }
+.z-4 { background: var(--color-warning); z-index: 4; top: 80px; left: 140px; }
+.z-5 { background: var(--color-danger); z-index: 5; top: 100px; left: 180px; }
+
+/* Stacking Context */
+.stacking-context-demo {
+  position: relative;
+  height: 200px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.stack-parent {
+  position: absolute;
+  width: 180px;
+  height: 120px;
+  border-radius: var(--radius-md);
+  padding: 12px;
+}
+
+.stack-a {
+  background: var(--color-primary);
+  z-index: 2;
+  top: 20px;
+  left: 20px;
+}
+
+.stack-b {
+  background: var(--color-secondary);
+  z-index: 3;
+  top: 60px;
+  left: 120px;
+}
+
+.stack-label {
+  color: white;
+  font-size: 11px;
+}
+
+.stack-child {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  background: var(--color-warning);
+  color: var(--color-gray-900);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  bottom: -20px;
+  right: -20px;
+}
+
+.stack-a-child { z-index: 100; }
+.stack-b-child { z-index: 1; }
+
+.stack-note {
+  margin: 16px 0 0 0;
+  font-size: 12px;
+  color: var(--color-gray-500);
+}
+
+/* Negative Z-Index */
+.negative-z-demo {
+  position: relative;
+  height: 150px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+}
+
+.neg-z-container {
+  position: relative;
+  height: 100%;
+  background: white;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.neg-z-box {
+  position: absolute;
+  width: 150px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.neg-z-behind {
+  background: var(--color-danger);
+  z-index: -1;
+  top: 40px;
+  left: 40px;
+}
+
+.neg-z-front {
+  background: var(--color-success);
+  z-index: 1;
+  top: 60px;
+  left: 100px;
+}
+
+.neg-z-bg {
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  padding: 20px;
+  background: var(--color-gray-300);
+  font-size: 11px;
+  border-radius: var(--radius-sm);
+}
+
+/* Auto vs Integer */
+.auto-int-demo {
+  position: relative;
+  height: 200px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.auto-container {
+  position: absolute;
+  width: 180px;
+  height: 100px;
+  border-radius: var(--radius-md);
+  padding: 12px;
+}
+
+.auto-parent {
+  background: var(--color-primary);
+  z-index: auto;
+  top: 20px;
+  left: 20px;
+}
+
+.int-parent {
+  background: var(--color-secondary);
+  z-index: 0;
+  top: 60px;
+  left: 150px;
+}
+
+.auto-label {
+  color: white;
+  font-size: 11px;
+}
+
+.auto-child, .int-child {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  background: var(--color-warning);
+  color: var(--color-gray-900);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  bottom: -25px;
+  right: -25px;
+  z-index: 10;
+}
+
+/* Position Affects Z-Index */
+.position-z-demo {
+  position: relative;
+  height: 150px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+}
+
+.pos-z-box {
+  width: 180px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 11px;
+  border-radius: var(--radius-sm);
+}
+
+.pos-static {
+  position: static;
+  z-index: 100;
+  background: var(--color-primary);
+  margin: 10px;
+}
+
+.pos-relative {
+  position: relative;
+  z-index: 50;
+  background: var(--color-secondary);
+  margin: -30px 0 0 50px;
+}
+
+.pos-absolute {
+  position: absolute;
+  z-index: 30;
+  background: var(--color-success);
+  top: 80px;
+  left: 100px;
+}
+
+/* Layered UI Elements */
+.layered-ui-demo {
+  position: relative;
+  height: 250px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ui-content {
+  padding: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.ui-content p {
+  margin: 0 0 12px 0;
+}
+
+.ui-btn {
+  padding: 8px 16px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.ui-dropdown {
+  position: absolute;
+  top: 80px;
+  left: 16px;
+  z-index: 1000;
+}
+
+.dropdown-menu {
+  background: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.dropdown-item {
+  padding: 10px 16px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--color-gray-100);
+}
+
+.ui-tooltip {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--color-gray-900);
+  color: white;
+  padding: 8px 12px;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+  z-index: 1000;
+}
+
+.ui-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1040;
+}
+
+.ui-modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  z-index: 1050;
+}
+
+.ui-modal p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Overlapping Cards */
+.overlap-cards-demo {
+  position: relative;
+  height: 200px;
+  padding-left: 40px;
+}
+
+.overlap-card {
+  position: absolute;
+  width: 140px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.2s, z-index 0.2s;
+}
+
+.overlap-card:hover {
+  transform: translateY(-10px);
+  z-index: 10 !important;
+}
+
+.overlap-1 { background: var(--color-primary); z-index: 1; left: 0; top: 40px; }
+.overlap-2 { background: var(--color-secondary); z-index: 2; left: 60px; top: 30px; }
+.overlap-3 { background: var(--color-success); z-index: 3; left: 120px; top: 50px; }
+.overlap-4 { background: var(--color-warning); z-index: 4; left: 180px; top: 35px; }
+.overlap-5 { background: var(--color-danger); z-index: 5; left: 240px; top: 45px; }
+
+/* Transform Creates Stacking Context */
+.transform-stack-demo {
+  position: relative;
+  height: 200px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.transform-parent {
+  position: absolute;
+  width: 160px;
+  height: 100px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+.no-transform {
+  background: var(--color-primary);
+  top: 20px;
+  left: 20px;
+}
+
+.with-transform {
+  background: var(--color-secondary);
+  top: 50px;
+  left: 150px;
+  transform: rotate(0deg);
+}
+
+.transform-label {
+  color: white;
+  font-size: 11px;
+}
+
+.transform-child {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  background: var(--color-warning);
+  color: var(--color-gray-900);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  bottom: -20px;
+  right: -20px;
+  z-index: 100;
+}
+
+.transform-sibling {
+  position: absolute;
+  width: 120px;
+  height: 60px;
+  background: var(--color-danger);
+  color: white;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  bottom: 20px;
+  right: 20px;
+  z-index: 50;
+}
+
+/* Opacity Creates Stacking Context */
+.opacity-stack-demo {
+  position: relative;
+  height: 200px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.opacity-parent {
+  position: absolute;
+  width: 160px;
+  height: 100px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+.opacity-1 {
+  background: var(--color-primary);
+  opacity: 1;
+  top: 20px;
+  left: 20px;
+}
+
+.opacity-partial {
+  background: var(--color-secondary);
+  opacity: 0.99;
+  top: 50px;
+  left: 150px;
+}
+
+.opacity-label {
+  color: white;
+  font-size: 11px;
+}
+
+.opacity-child {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  background: var(--color-warning);
+  color: var(--color-gray-900);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  bottom: -20px;
+  right: -20px;
+  z-index: 100;
+}
+
+.opacity-sibling {
+  position: absolute;
+  width: 120px;
+  height: 60px;
+  background: var(--color-danger);
+  color: white;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  bottom: 20px;
+  right: 20px;
+  z-index: 50;
+}
+
+/* Fixed Position Stacking (Simulated) */
+.fixed-stack-demo {
+  position: relative;
+  height: 200px;
+  background: var(--color-gray-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.fixed-sim {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 11px;
+}
+
+.fixed-header {
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: var(--color-gray-800);
+  z-index: 100;
+}
+
+.fixed-content {
+  padding: 50px 16px 16px;
+}
+
+.fixed-content p {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+.fixed-sidebar {
+  top: 40px;
+  left: 0;
+  bottom: 0;
+  width: 80px;
+  background: var(--color-primary);
+  z-index: 90;
+}
+
+.fixed-fab {
+  bottom: 16px;
+  right: 16px;
+  width: 50px;
+  height: 50px;
+  background: var(--color-danger);
+  border-radius: 50%;
+  z-index: 110;
+}
+
+/* Isolation Property */
+.isolation-demo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.iso-container {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  padding: 16px;
+  border-radius: var(--radius-md);
+  position: relative;
+  height: 100px;
+}
+
+.iso-label {
+  color: white;
+  font-size: 11px;
+}
+
+.no-isolation {
+  isolation: auto;
+}
+
+.with-isolation {
+  isolation: isolate;
+}
+
+.iso-box {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  padding: 12px;
+  background: white;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+}
+
+.iso-mix {
+  mix-blend-mode: multiply;
+}
+
+/* Z-Index Scale Reference */
+.z-scale-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.z-scale-item {
+  padding: 10px 16px;
+  color: white;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.z-dropdown { background: var(--color-gray-500); }
+.z-sticky { background: var(--color-gray-600); }
+.z-fixed { background: var(--color-gray-700); }
+.z-modal-backdrop { background: var(--color-gray-800); }
+.z-modal { background: var(--color-primary); }
+.z-popover { background: var(--color-secondary); }
+.z-tooltip { background: var(--color-gray-900); }
+
+/* Natural Stacking Order */
+.natural-stack-demo {
+  position: relative;
+  height: 150px;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+}
+
+.natural-box {
+  position: absolute;
+  width: 150px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+  border-radius: var(--radius-md);
+}
+
+.natural-1 {
+  background: var(--color-primary);
+  top: 20px;
+  left: 20px;
+}
+
+.natural-2 {
+  background: var(--color-secondary);
+  top: 35px;
+  left: 80px;
+}
+
+.natural-3 {
+  background: var(--color-success);
+  top: 50px;
+  left: 140px;
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "visual-design": {
+      "command": "npx",
+      "args": [
+        "tsx",
+        "/Users/vilasmagare/Documents/extensions_farm/packages/extension-visual-design/bridge-server/mcp-standalone.ts"
+      ],
+      "env": {
+        "BRIDGE_URL": "http://localhost:3456"
+      }
+    }
+  }
+}

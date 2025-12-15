@@ -1,0 +1,171 @@
+/* Flexbox Layout Test Styles */
+
+.flexbox-tests {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Demo Grid */
+.flex-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.flex-demo-item {
+  background: var(--color-gray-50);
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+/* Flex Container */
+.flex-container {
+  display: flex;
+  background: var(--color-gray-100);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  min-height: 60px;
+}
+
+.flex-tall {
+  min-height: 120px;
+}
+
+/* Flex Children */
+.flex-child {
+  background: var(--color-primary);
+  color: white;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.flex-child-sm {
+  background: var(--color-secondary);
+  color: white;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.flex-child-fixed {
+  background: var(--color-info);
+  color: white;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  width: 70px;
+  text-align: center;
+}
+
+.flex-child-auto {
+  background: var(--color-success);
+  color: white;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+/* Flex Direction */
+.flex-row { flex-direction: row; }
+.flex-row-reverse { flex-direction: row-reverse; }
+.flex-column { flex-direction: column; }
+.flex-column-reverse { flex-direction: column-reverse; }
+
+/* Justify Content */
+.justify-demos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.justify-demo {
+  background: var(--color-gray-50);
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+.justify-start { justify-content: flex-start; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+.justify-evenly { justify-content: space-evenly; }
+
+/* Align Items */
+.align-stretch { align-items: stretch; }
+.align-start { align-items: flex-start; }
+.align-center { align-items: center; }
+.align-end { align-items: flex-end; }
+.align-baseline { align-items: baseline; }
+
+/* Flex Wrap */
+.wrap-demos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wrap-demo {
+  background: var(--color-gray-50);
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+.flex-nowrap { flex-wrap: nowrap; overflow-x: auto; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-wrap-reverse { flex-wrap: wrap-reverse; }
+
+/* Flex Grow/Shrink/Basis */
+.grow-demos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.grow-demo {
+  background: var(--color-gray-50);
+  padding: 12px;
+  border-radius: var(--radius-md);
+}
+
+.flex-grow-0 { flex-grow: 0; }
+.flex-grow-1 { flex-grow: 1; }
+.flex-grow-2 { flex-grow: 2; }
+
+.flex-basis-auto { flex-basis: auto; }
+.flex-basis-100 { flex-basis: 100px; }
+.flex-basis-200 { flex-basis: 200px; }
+
+.flex-1 { flex: 1; }
+.flex-2 { flex: 2; }
+
+/* Gap */
+.gap-0 { gap: 0; }
+.gap-8 { gap: 8px; }
+.gap-16 { gap: 16px; }
+.gap-mixed { row-gap: 8px; column-gap: 24px; }
+
+/* Order */
+.order-1 { order: 1; }
+.order-2 { order: 2; }
+.order-3 { order: 3; }
+
+/* Align Self */
+.self-start { align-self: flex-start; }
+.self-center { align-self: center; }
+.self-end { align-self: flex-end; }
+.self-stretch { align-self: stretch; }
+
+/* Nested */
+.nested-row {
+  padding: 8px;
+  background: var(--color-gray-200);
+  margin: 4px 0;
+  border-radius: var(--radius-sm);
+}

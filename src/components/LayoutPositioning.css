@@ -1,0 +1,324 @@
+/* Positioning Test Styles */
+
+.positioning-tests {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Static */
+.position-demo-container {
+  background: var(--color-gray-100);
+  padding: 16px;
+  border-radius: var(--radius-md);
+}
+
+.pos-static {
+  background: var(--color-primary);
+  color: white;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  margin: 8px 0;
+}
+
+/* Relative */
+.pos-relative {
+  position: relative;
+  background: var(--color-secondary);
+  color: white;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  margin: 8px 0;
+}
+
+.offset-example {
+  top: 20px;
+  left: 30px;
+}
+
+/* Absolute */
+.absolute-container {
+  position: relative;
+  background: var(--color-gray-100);
+  height: 300px;
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.pos-absolute {
+  position: absolute;
+  background: var(--color-primary);
+  color: white;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+.abs-top-left { top: 10px; left: 10px; }
+.abs-top-right { top: 10px; right: 10px; }
+.abs-bottom-left { bottom: 10px; left: 10px; }
+.abs-bottom-right { bottom: 10px; right: 10px; }
+.abs-center {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.placeholder-text {
+  text-align: center;
+  color: var(--color-gray-500);
+  max-width: 300px;
+  margin: 100px auto;
+}
+
+/* Fixed Demo */
+.fixed-demo-wrapper {
+  background: var(--color-gray-100);
+  padding: 16px;
+  border-radius: var(--radius-md);
+}
+
+.fixed-demo-viewport {
+  position: relative;
+  height: 200px;
+  overflow-y: auto;
+  background: white;
+  border: 2px solid var(--color-gray-300);
+  border-radius: var(--radius-sm);
+}
+
+.pos-fixed-demo {
+  position: sticky;
+  background: var(--color-danger);
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  font-size: 12px;
+  z-index: 10;
+}
+
+.fixed-top { top: 0; }
+.fixed-bottom { bottom: 0; }
+
+.scrollable-content {
+  padding: 50px 16px;
+}
+
+.scrollable-content p {
+  margin: 8px 0;
+  color: var(--color-gray-600);
+}
+
+/* Sticky */
+.sticky-demo-container {
+  height: 300px;
+  overflow-y: auto;
+  background: var(--color-gray-100);
+  border-radius: var(--radius-md);
+}
+
+.sticky-section {
+  margin-bottom: 8px;
+}
+
+.pos-sticky {
+  position: sticky;
+  top: 0;
+}
+
+.sticky-header {
+  background: var(--color-warning);
+  color: white;
+  padding: 12px 16px;
+  font-weight: 600;
+}
+
+.sticky-content {
+  background: white;
+  padding: 12px 16px;
+}
+
+.sticky-content p {
+  margin: 4px 0;
+  color: var(--color-gray-600);
+}
+
+/* Float */
+.float-container {
+  background: var(--color-gray-100);
+  padding: 16px;
+  border-radius: var(--radius-md);
+}
+
+.float-left {
+  float: left;
+  background: var(--color-primary);
+  color: white;
+  padding: 16px;
+  margin: 0 16px 8px 0;
+  border-radius: var(--radius-sm);
+}
+
+.float-right {
+  float: right;
+  background: var(--color-secondary);
+  color: white;
+  padding: 16px;
+  margin: 0 0 8px 16px;
+  border-radius: var(--radius-sm);
+}
+
+.float-text {
+  color: var(--color-gray-700);
+  line-height: 1.6;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Clear Demo */
+.clear-demo {
+  background: var(--color-gray-100);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.clear-both {
+  clear: both;
+  background: var(--color-success);
+  color: white;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  margin: 8px 0;
+}
+
+.clear-right {
+  clear: right;
+  background: var(--color-info);
+  color: white;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+}
+
+/* Inset Properties */
+.inset-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.inset-demo {
+  background: var(--color-gray-50);
+  padding: 8px;
+  border-radius: var(--radius-md);
+}
+
+.inset-container {
+  position: relative;
+  height: 80px;
+  background: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+}
+
+.inset-top { top: 10px; left: 50%; transform: translateX(-50%); }
+.inset-right { right: 10px; top: 50%; transform: translateY(-50%); }
+.inset-bottom { bottom: 10px; left: 50%; transform: translateX(-50%); }
+.inset-left { left: 10px; top: 50%; transform: translateY(-50%); }
+.inset-all { inset: 10px; display: flex; align-items: center; justify-content: center; }
+.inset-yx { inset: 10px 20px; display: flex; align-items: center; justify-content: center; }
+
+/* Centering */
+.centering-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.centering-demo {
+  background: var(--color-gray-50);
+  padding: 8px;
+  border-radius: var(--radius-md);
+}
+
+.center-container {
+  position: relative;
+  height: 100px;
+  background: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+}
+
+.center-transform {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.center-inset-margin {
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+}
+
+.center-calc {
+  top: calc(50% - 18px);
+  left: calc(50% - 40px);
+}
+
+/* Containing Block */
+.containing-outer {
+  background: var(--color-gray-100);
+  border: 3px solid var(--color-gray-400);
+  padding: 20px;
+  border-radius: var(--radius-md);
+}
+
+.containing-middle {
+  position: relative;
+  background: var(--color-gray-50);
+  border: 3px solid var(--color-danger);
+  padding: 20px;
+  min-height: 150px;
+  border-radius: var(--radius-sm);
+}
+
+.containing-inner {
+  background: white;
+  border: 2px dashed var(--color-gray-300);
+  padding: 16px;
+  border-radius: var(--radius-sm);
+}
+
+.contained-element {
+  background: var(--color-primary);
+  top: 10px;
+  right: 10px;
+  max-width: 200px;
+  font-size: 11px;
+}
+
+/* Multi-column */
+.multicol-demo {
+  column-count: 3;
+  column-gap: 24px;
+  column-rule: 1px solid var(--color-gray-300);
+  background: var(--color-gray-50);
+  padding: 16px;
+  border-radius: var(--radius-md);
+}
+
+.multicol-demo p {
+  margin: 0 0 16px 0;
+  color: var(--color-gray-700);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .multicol-demo {
+    column-count: 1;
+  }
+}
