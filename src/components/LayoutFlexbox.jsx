@@ -9,7 +9,7 @@ export default function LayoutFlexbox() {
         <div className="flex-demo-grid">
           <div className="flex-demo-item">
             <span className="test-label">Row (default)</span>
-            <div className="flex-container flex-row">
+            <div className="flex-container flex-row justify-between">
               <div className="flex-child">1</div>
               <div className="flex-child">2</div>
               <div className="flex-child">3</div>
