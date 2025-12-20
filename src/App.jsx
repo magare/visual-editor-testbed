@@ -76,7 +76,6 @@ function App() {
           ☰
         </button>
         <h1>Visual Editor Testbed</h1>
-        <span className="header-badge">Chrome Extension Testing Lab</span>
         <button
           className="theme-toggle"
           onClick={toggleTheme}
