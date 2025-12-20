@@ -2,6 +2,12 @@
 
 A comprehensive React application designed as a testing environment for visual editing tools, browser extensions, CSS manipulation libraries, and UI development workflows.
 
+## Screenshots
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| ![Light Mode](./assets/screenshot-light.png) | ![Dark Mode](./assets/screenshot-dark.png) |
+
 ## What is this?
 
 This testbed provides a rich collection of UI components and CSS scenarios that are useful for:
